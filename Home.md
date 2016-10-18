@@ -2,6 +2,8 @@
 
 This Project is to complete the below exercises:
 
+All the related solutions and results can be found [https://github.com/prsshini/Russell-Tech-Asses](https://github.com/prsshini/Russell-Tech-Asses)
+
 ## **Part One: Weather Data**
 In [weather.dat](http://codekata.com/data/04/weather.dat)you’ll find daily weather data for Morristown, NJ for June 2002. Download this text file, then write a program to output the day number (column one) with the smallest temperature spread (the maximum temperature is the second column, the minimum the third column).
 ## Part Two: Soccer League Table
