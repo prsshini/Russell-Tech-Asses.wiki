@@ -2,6 +2,7 @@
 
 This Project is to complete the below exercises:
 
+R Programming language is used to solve these problems. 
 All the related solutions and results can be found [https://github.com/prsshini/Russell-Tech-Asses](https://github.com/prsshini/Russell-Tech-Asses)
 
 ## **Part One: Weather Data**
